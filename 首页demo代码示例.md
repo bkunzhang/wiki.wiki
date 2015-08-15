@@ -1,3 +1,5 @@
+首页的demo一般用来显示最新的几篇文章列表,同时提供翻页没,下面是具体的html代码示例
+
 ```html
 <!DOCTYPE html>
 <html lang="zh-CN">                  // 这里推荐加上语言,可以让chrome浏览器识别提供更准确的翻译
