@@ -42,6 +42,7 @@
       <header class="main-header" itemscope itemtype="http://schema.org/Organization">  // 使用`header`语义化标签设置网站首部,同时加上了微数据标记
         <h1 class="site-title">                            // 网站标题使用H1标签利于SEO
         <a href="/" title="Home" itemprop="url">ibrother</a>        // 给网站的链接加上微数据标记
+        </h1>
         <nav class="navigation">                           // 导航栏采用语义化的`nav`标签
           <ul>                                             // 导航栏的具体链接使用`ul`无序列表以便更好的SEO
             <li><a href="/archive/" rel="bookmark">归档</a></li>
@@ -57,7 +58,6 @@
             <li><a href="/about/" rel="bookmark">关于</a></li>
           </ul>
         </nav>
-        </h1>
       </header>
       <main>                                           // 使用语义化的`main`标签表示网站的真正主体内容
       <div class="post-list" itemprop="mainContentOfPage">     // 定义一个`div`将首页的文章列表包裹起来,这个非必须,主要是为了配合样式
